@@ -1,0 +1,6 @@
+{
+  "name": "Pakistan Lead Generator Agent",
+  "description": "An AI agent that searches Google Maps and Google Search for business leads in Pakistan, filters those without websites or with basic/broken landing pages, targets profiles with 50+ reviews, and saves them directly to Google Sheets with custom outreach pitches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
